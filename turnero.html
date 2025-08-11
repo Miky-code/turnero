@@ -3,9 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <title>Turnos</title>
 </head>
 <body>
-    
+    <div class="op">
+        <div class="bton" id="bton_crear">Crear Turno</div>
+        <div class="bton" id="bton_act">Actualizar Turno</div>
+        <div class="bton" id="bton_info">Informacion Turno</div>
+    </div>
+    <div class="panel_info"></div>
+
+    <fieldset class="crear_tur">
+        <legend>Ingresar datos</legend>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre">
+        <label for="dni">DNI:</label>
+        <input type="number" id="dni">
+        <label for="O. S.">Obra Social:</label>
+        <input type="text" id="O. S.">
+        <label for="esp">Especialidad:</label>
+        <input type="text" id="esp" >
+        <button>Pedir Turno</button>
+    </fieldset>
+
 </body>
 </html>
